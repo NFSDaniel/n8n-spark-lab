@@ -8,7 +8,7 @@ const stats = [
 
 export default function TrustBar() {
   return (
-    <div className="border-y border-border bg-secondary/50 py-5">
+    <div className="border-y border-border/50 glass py-5">
       <div className="container mx-auto px-4 flex flex-wrap items-center justify-center gap-8 md:gap-16">
         {stats.map((s) => (
           <div key={s.label} className="flex items-center gap-2.5 text-muted-foreground">

@@ -1,26 +1,34 @@
-import { Play } from "lucide-react";
+import { Play, ArrowRight } from "lucide-react";
 import { useFadeIn } from "@/hooks/useFadeIn";
 
 const projects = [
   {
-    title: "Instagram Auto-Responder for Real Estate",
-    desc: "Automatically replies to DMs, books viewings in Google Calendar, sends Telegram alerts. Saves 2h/day.",
-    tags: ["n8n", "OpenAI", "Instagram API"],
+    title: "Instagram Lead Machine for Real Estate",
+    desc: "Automated DM responses, calendar booking, Telegram alerts",
+    result: "2h/day saved, 30% more viewings booked",
+    tags: ["n8n", "OpenAI", "Instagram API", "Google Calendar"],
+    featured: true,
   },
   {
-    title: "OLX Lead Scraper & CRM Sync",
-    desc: "Scrapes new listings every 30 minutes, enriches data with AI, and pushes to Google Sheets + Telegram.",
-    tags: ["n8n", "Web Scraping", "Google Sheets"],
+    title: "OLX Property Scraper → CRM Pipeline",
+    desc: "Daily scraping, auto-notification, CRM integration",
+    result: "5 new listings/day, competitor intel",
+    tags: ["n8n", "Apify", "Pipedrive", "Telegram"],
+    featured: false,
   },
   {
-    title: "AI Customer Support Bot",
-    desc: "WhatsApp chatbot that handles FAQs, books appointments, and escalates complex queries to humans.",
-    tags: ["n8n", "OpenAI", "WhatsApp API"],
+    title: "WhatsApp Booking Bot",
+    desc: "Accept appointments via WhatsApp, sync to calendar",
+    result: "40% reduction in no-shows",
+    tags: ["n8n", "Twilio", "Google Calendar"],
+    featured: false,
   },
   {
-    title: "Booking System Automation",
-    desc: "Connects Calendly → Google Calendar → CRM → email confirmations. Zero manual data entry.",
-    tags: ["n8n", "Calendly", "Gmail API"],
+    title: "Multi-Platform Review Collection",
+    desc: "Post-service SMS, Google review requests, sentiment routing",
+    result: "10 reviews/month increase",
+    tags: ["n8n", "Twilio", "Google My Business"],
+    featured: false,
   },
 ];
 
@@ -28,35 +36,54 @@ export default function Portfolio({ onOpenVideo }: { onOpenVideo: () => void }) 
   const ref = useFadeIn();
 
   return (
-    <section id="portfolio" className="py-24 bg-section-dark">
-      <div ref={ref} className="fade-in-section container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center text-section-dark-foreground">
-          Real Automations. Real Results.
-        </h2>
-        <div className="mt-14 grid md:grid-cols-2 gap-6">
+    <section id="portfolio" className="py-24 relative overflow-hidden">
+      {/* Radial accent */}
+      <div className="absolute inset-0 gradient-radial-accent pointer-events-none" />
+
+      <div ref={ref} className="fade-in-section container mx-auto px-4 relative z-10">
+        <div className="text-center mb-14">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">
+            Real Automations. Real Results.
+          </h2>
+        </div>
+
+        {/* Bento grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-5xl mx-auto">
           {projects.map((p) => (
             <div
               key={p.title}
-              className="bg-section-dark-foreground/5 border border-section-dark-foreground/10 rounded-2xl overflow-hidden group"
+              className={`glass-card rounded-3xl overflow-hidden border-glow-hover group ${p.featured ? "md:row-span-2" : ""}`}
             >
+              {/* Video thumbnail */}
               <div
                 onClick={onOpenVideo}
-                className="relative aspect-video bg-section-dark-foreground/5 flex items-center justify-center cursor-pointer"
+                className={`relative bg-muted/20 flex items-center justify-center cursor-pointer overflow-hidden ${p.featured ? "aspect-[4/3]" : "aspect-video"}`}
               >
-                <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center group-hover:bg-primary/30 transition-colors">
-                  <Play size={28} className="text-primary ml-1" />
+                {/* Gradient placeholder */}
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5" />
+                <div className="w-14 h-14 rounded-full gradient-blue-purple flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-primary/30">
+                  <Play size={24} className="text-primary-foreground ml-1" />
                 </div>
               </div>
+
+              {/* Content */}
               <div className="p-6">
-                <h3 className="text-lg font-semibold text-section-dark-foreground">{p.title}</h3>
-                <p className="mt-2 text-section-dark-foreground/60 text-sm leading-relaxed">{p.desc}</p>
-                <div className="mt-4 flex flex-wrap gap-2">
+                <h3 className="text-base font-semibold text-foreground">{p.title}</h3>
+                <p className="mt-1 text-xs font-medium text-success">{p.result}</p>
+                <p className="mt-2 text-muted-foreground text-sm leading-relaxed">{p.desc}</p>
+                <div className="mt-4 flex flex-wrap gap-1.5">
                   {p.tags.map((t) => (
-                    <span key={t} className="px-3 py-1 text-xs font-medium rounded-full bg-primary/10 text-primary">
+                    <span key={t} className="px-2.5 py-0.5 text-[11px] font-mono font-medium rounded-full bg-primary/10 text-primary/80 border border-primary/15">
                       {t}
                     </span>
                   ))}
                 </div>
+                <button
+                  onClick={onOpenVideo}
+                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:gap-3 transition-all duration-300"
+                >
+                  Watch Demo <ArrowRight size={14} />
+                </button>
               </div>
             </div>
           ))}

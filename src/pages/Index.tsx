@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Navbar from "@/components/landing/Navbar";
 import Hero from "@/components/landing/Hero";
-import TrustBar from "@/components/landing/TrustBar";
+import MetricsCards from "@/components/landing/MetricsCards";
 import Services from "@/components/landing/Services";
 import Portfolio from "@/components/landing/Portfolio";
 import HowItWorks from "@/components/landing/HowItWorks";
@@ -19,10 +19,10 @@ const Index = () => {
   const [videoOpen, setVideoOpen] = useState(false);
 
   return (
-    <>
+    <main>
       <Navbar onOpenCalendly={() => setCalendlyOpen(true)} />
       <Hero onOpenCalendly={() => setCalendlyOpen(true)} />
-      <TrustBar />
+      <MetricsCards />
       <Services />
       <Portfolio onOpenVideo={() => setVideoOpen(true)} />
       <HowItWorks />
@@ -34,7 +34,7 @@ const Index = () => {
       <WhatsAppButton />
       <CalendlyModal open={calendlyOpen} onClose={() => setCalendlyOpen(false)} />
       <VideoModal open={videoOpen} onClose={() => setVideoOpen(false)} />
-    </>
+    </main>
   );
 };
 

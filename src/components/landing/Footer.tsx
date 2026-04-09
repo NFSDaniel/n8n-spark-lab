@@ -2,19 +2,15 @@ import { Instagram, Linkedin, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border/50 relative">
-      {/* Top gradient line */}
-      <div className="absolute top-0 left-0 right-0 h-px gradient-blue-purple opacity-40" />
-
+    <footer className="border-t border-border">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-          {/* Left */}
           <div>
-            <div className="flex items-center gap-3 mb-3">
-              <div className="w-9 h-9 rounded-xl gradient-blue-purple flex items-center justify-center font-bold text-sm text-primary-foreground">
+            <div className="flex items-center gap-2.5 mb-3">
+              <div className="w-8 h-8 rounded-lg bg-foreground flex items-center justify-center text-xs font-bold text-background">
                 DT
               </div>
-              <span className="text-foreground font-semibold">Daniel Tofan</span>
+              <span className="text-foreground font-medium text-sm">Daniel Tofan</span>
             </div>
             <p className="text-muted-foreground text-sm">
               Automation Expert. 16 Years Old. 50+ Projects.
@@ -22,7 +18,6 @@ export default function Footer() {
             <p className="text-muted-foreground/60 text-xs mt-2">© 2025 Daniel Tofan</p>
           </div>
 
-          {/* Center */}
           <div className="flex flex-wrap gap-6 justify-start md:justify-center">
             {[
               { label: "Portfolio", href: "#portfolio" },
@@ -35,7 +30,6 @@ export default function Footer() {
             ))}
           </div>
 
-          {/* Right */}
           <div className="flex gap-3 justify-start md:justify-end">
             {[
               { icon: Instagram, href: "#", label: "Instagram" },
@@ -48,9 +42,9 @@ export default function Footer() {
                 target={s.href.startsWith("http") ? "_blank" : undefined}
                 rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
                 aria-label={s.label}
-                className="w-10 h-10 rounded-full glass flex items-center justify-center text-muted-foreground hover:text-primary hover:glow-blue transition-all duration-300"
+                className="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/20 transition-colors"
               >
-                <s.icon size={18} />
+                <s.icon size={16} strokeWidth={1.5} />
               </a>
             ))}
           </div>

@@ -5,20 +5,19 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
   const ref = useFadeIn();
 
   return (
-    <section id="pricing" className="py-24 grid-bg relative">
-      <div ref={ref} className="fade-in-section container mx-auto px-4 max-w-4xl">
-        <div className="text-center mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Simple, Transparent Pricing</h2>
+    <section id="pricing" className="py-32 bg-muted/50">
+      <div ref={ref} className="fade-in-section container mx-auto px-4 max-w-3xl">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">Simple, Transparent Pricing</h2>
           <p className="mt-3 text-muted-foreground">Choose what fits your needs</p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 items-start">
-          {/* One-Time */}
-          <div className="glass-card rounded-3xl p-8 border-glow-hover">
-            <span className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-muted text-muted-foreground mb-4">
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="bg-card border border-border rounded-xl p-8">
+            <span className="inline-block px-3 py-1 rounded-md text-xs font-medium bg-muted text-muted-foreground mb-4">
               Custom Build
             </span>
-            <h3 className="text-lg font-semibold text-foreground">One-Time Project</h3>
+            <h3 className="text-base font-semibold text-foreground">One-Time Project</h3>
             <div className="mt-4">
               <span className="text-3xl font-bold text-foreground">€300 – €5,000</span>
               <p className="text-sm text-muted-foreground mt-1">Based on complexity</p>
@@ -37,21 +36,20 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
             </ul>
             <button
               onClick={onOpenCalendly}
-              className="mt-8 w-full py-3 rounded-full border border-border text-foreground font-semibold text-sm hover:border-primary/50 hover:bg-primary/5 transition-all duration-300"
+              className="mt-8 w-full py-2.5 rounded-lg border border-border text-foreground font-medium text-sm hover:bg-muted transition-colors"
             >
               Request Quote
             </button>
           </div>
 
-          {/* Retainer - featured */}
-          <div className="glass-card rounded-3xl p-8 border-glow-hover glow-blue relative md:scale-105 border-primary/30">
-            <span className="absolute -top-3 right-6 gradient-blue-purple text-primary-foreground text-xs font-bold px-4 py-1 rounded-full shadow-lg shadow-primary/30">
+          <div className="bg-card border-2 border-foreground rounded-xl p-8 relative">
+            <span className="absolute -top-3 right-6 bg-foreground text-background text-xs font-medium px-3 py-1 rounded-md">
               POPULAR
             </span>
-            <span className="inline-block px-3 py-1 rounded-full text-xs font-medium gradient-blue-purple text-primary-foreground mb-4">
+            <span className="inline-block px-3 py-1 rounded-md text-xs font-medium bg-foreground text-background mb-4">
               Best Value
             </span>
-            <h3 className="text-lg font-semibold text-foreground">Monthly Retainer</h3>
+            <h3 className="text-base font-semibold text-foreground">Monthly Retainer</h3>
             <div className="mt-4">
               <span className="text-3xl font-bold text-foreground">€300 – €500</span>
               <span className="text-muted-foreground text-sm ml-1">/month</span>
@@ -72,7 +70,7 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
             </ul>
             <button
               onClick={onOpenCalendly}
-              className="mt-8 w-full py-3 rounded-full gradient-blue-purple text-primary-foreground font-semibold text-sm shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:scale-[1.02] transition-all duration-300"
+              className="mt-8 w-full py-2.5 rounded-lg bg-foreground text-background font-medium text-sm hover:opacity-80 transition-opacity"
             >
               Book Consultation
             </button>

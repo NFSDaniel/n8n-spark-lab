@@ -13,17 +13,17 @@ export default function FAQ() {
   const ref = useFadeIn();
 
   return (
-    <section id="faq" className="py-24">
+    <section id="faq" className="py-32 bg-muted/50">
       <div ref={ref} className="fade-in-section container mx-auto px-4 max-w-2xl">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Common Questions</h2>
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">Common Questions</h2>
         </div>
         <Accordion type="single" collapsible className="space-y-3">
           {faqs.map((f, i) => (
             <AccordionItem
               key={i}
               value={`faq-${i}`}
-              className="glass-card rounded-2xl border-0 px-6 overflow-hidden data-[state=open]:glow-blue transition-shadow duration-300"
+              className="bg-card border border-border rounded-xl px-6 overflow-hidden"
             >
               <AccordionTrigger className="text-left text-foreground font-medium hover:no-underline text-sm py-5">
                 {f.q}

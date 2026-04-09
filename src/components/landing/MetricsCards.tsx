@@ -2,28 +2,23 @@ import { TrendingUp, Euro, Zap } from "lucide-react";
 import { useFadeIn } from "@/hooks/useFadeIn";
 
 const metrics = [
-  { icon: TrendingUp, value: "10-20h", label: "Time Saved Weekly", color: "from-primary to-secondary" },
-  { icon: Euro, value: "€300-5K", label: "Project Range", color: "from-secondary to-primary" },
-  { icon: Zap, value: "24/7", label: "Automation Uptime", color: "from-cyan-500 to-primary" },
+  { icon: TrendingUp, value: "10-20h", label: "Time Saved Weekly" },
+  { icon: Euro, value: "€300-5K", label: "Project Range" },
+  { icon: Zap, value: "24/7", label: "Automation Uptime" },
 ];
 
 export default function MetricsCards() {
   const ref = useFadeIn();
 
   return (
-    <div className="relative z-10 -mt-16 pb-8">
+    <div className="pb-16">
       <div ref={ref} className="fade-in-section container mx-auto px-4">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
-          {metrics.map((m, i) => (
-            <div
-              key={m.label}
-              className={`glass-card rounded-2xl p-6 border-glow-hover ${i === 1 ? "sm:-translate-y-2" : ""}`}
-            >
-              <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${m.color} flex items-center justify-center mb-3`}>
-                <m.icon size={20} className="text-primary-foreground" />
-              </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-border rounded-xl overflow-hidden max-w-3xl mx-auto border border-border">
+          {metrics.map((m) => (
+            <div key={m.label} className="bg-card p-8 text-center">
+              <m.icon size={20} className="text-muted-foreground mx-auto mb-3" strokeWidth={1.5} />
               <p className="text-2xl font-bold text-foreground">{m.value}</p>
-              <p className="text-sm text-muted-foreground mt-0.5">{m.label}</p>
+              <p className="text-sm text-muted-foreground mt-1">{m.label}</p>
             </div>
           ))}
         </div>

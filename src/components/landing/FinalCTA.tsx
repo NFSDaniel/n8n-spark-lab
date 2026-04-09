@@ -5,32 +5,26 @@ export default function FinalCTA({ onOpenCalendly }: { onOpenCalendly: () => voi
   const ref = useFadeIn();
 
   return (
-    <section className="py-24 relative overflow-hidden">
-      {/* Gradient background */}
-      <div className="absolute inset-0 gradient-blue-purple opacity-90" />
-      {/* Blob decorations */}
-      <div className="absolute top-0 right-0 w-[300px] h-[300px] rounded-full bg-primary-foreground/5 blur-[80px] blob-float" />
-      <div className="absolute bottom-0 left-0 w-[200px] h-[200px] rounded-full bg-primary-foreground/5 blur-[60px] blob-float-delayed" />
-
-      <div ref={ref} className="fade-in-section container mx-auto px-4 text-center relative z-10">
-        <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-foreground">
+    <section className="py-32 border-t border-border">
+      <div ref={ref} className="fade-in-section container mx-auto px-4 text-center max-w-xl">
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">
           Ready to Save 10 Hours This Week?
         </h2>
-        <p className="mt-4 text-primary-foreground/80 max-w-md mx-auto text-lg">
+        <p className="mt-4 text-muted-foreground text-base">
           Book a free call. No commitment. Just results.
         </p>
         <button
           onClick={onOpenCalendly}
-          className="mt-8 inline-flex items-center gap-2 bg-primary-foreground text-background px-8 py-4 rounded-full font-semibold text-base shadow-2xl hover:scale-105 transition-all duration-300"
+          className="mt-8 inline-flex items-center gap-2 bg-foreground text-background px-8 py-3 rounded-lg font-medium text-sm hover:opacity-80 transition-opacity"
         >
-          Schedule Free Call Now <ArrowRight size={18} />
+          Schedule Free Call Now <ArrowRight size={16} />
         </button>
         <div className="mt-5">
           <a
             href="https://wa.me/?text=Hi%20Daniel!%20I%20want%20to%20automate..."
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-primary-foreground/70 hover:text-primary-foreground text-sm transition-colors"
+            className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground text-sm transition-colors"
           >
             <MessageCircle size={16} /> Or message me instantly on WhatsApp
           </a>

@@ -23,40 +23,36 @@ export default function Testimonials() {
   const ref = useFadeIn();
 
   return (
-    <section className="py-24 relative overflow-hidden">
-      {/* Purple accent */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-secondary/8 blur-[120px]" />
-
-      <div ref={ref} className="fade-in-section container mx-auto px-4 relative z-10">
-        <div className="text-center mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">What Clients Say</h2>
+    <section className="py-32">
+      <div ref={ref} className="fade-in-section container mx-auto px-4">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">What Clients Say</h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto relative">
+        <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto relative">
           {testimonials.map((t) => (
-            <div key={t.name} className="glass-card rounded-2xl p-6 relative">
-              <Quote size={32} className="text-primary/15 absolute top-4 left-4" />
+            <div key={t.name} className="border border-border rounded-xl p-6 relative">
+              <Quote size={24} className="text-border absolute top-4 left-4" />
               <div className="flex gap-0.5 mb-4">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={14} className="fill-amber-400 text-amber-400" />
+                  <Star key={i} size={13} className="fill-foreground/20 text-foreground/20" />
                 ))}
               </div>
-              <p className="text-foreground/90 text-sm leading-relaxed italic relative z-10">"{t.quote}"</p>
+              <p className="text-foreground/80 text-sm leading-relaxed relative z-10">"{t.quote}"</p>
               <div className="mt-5 flex items-center gap-3">
-                <div className="w-9 h-9 rounded-full gradient-blue-purple flex items-center justify-center text-xs font-bold text-primary-foreground">
+                <div className="w-8 h-8 rounded-full bg-muted flex items-center justify-center text-xs font-medium text-muted-foreground">
                   {t.name.charAt(0)}
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-foreground">{t.name}</p>
+                  <p className="text-sm font-medium text-foreground">{t.name}</p>
                   <p className="text-xs text-muted-foreground">{t.role}</p>
                 </div>
               </div>
             </div>
           ))}
 
-          {/* Coming soon overlay */}
-          <div className="absolute inset-0 bg-background/70 backdrop-blur-[3px] rounded-2xl flex items-center justify-center">
-            <span className="glass-strong px-6 py-3 rounded-full text-sm font-semibold text-muted-foreground shadow-lg">
+          <div className="absolute inset-0 bg-background/70 backdrop-blur-[2px] rounded-xl flex items-center justify-center">
+            <span className="border border-border bg-card px-5 py-2.5 rounded-lg text-sm font-medium text-muted-foreground">
               Coming Soon — Real Testimonials
             </span>
           </div>

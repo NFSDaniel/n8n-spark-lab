@@ -19,8 +19,8 @@ export default function CalendlyModal({ open, onClose }: { open: boolean; onClos
         </button>
         <div className="w-full h-full flex items-center justify-center">
           <div className="text-center p-8">
-            <p className="text-base font-semibold text-foreground mb-2">Calendly Embed</p>
-            <p className="text-sm text-muted-foreground">Replace this with your Calendly embed URL</p>
+            <p className="text-base font-semibold text-foreground mb-2">Integrare Calendly</p>
+            <p className="text-sm text-muted-foreground">Înlocuiește cu URL-ul tău de integrare Calendly</p>
           </div>
         </div>
       </div>

@@ -18,7 +18,7 @@ export default function VideoModal({ open, onClose }: { open: boolean; onClose: 
           <X size={16} className="text-foreground" />
         </button>
         <div className="w-full h-full flex items-center justify-center text-muted-foreground">
-          <p className="text-sm">Video embed placeholder — YouTube / Loom</p>
+          <p className="text-sm">Substitut pentru video — YouTube / Loom</p>
         </div>
       </div>
     </div>

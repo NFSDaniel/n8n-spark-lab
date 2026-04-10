@@ -1,9 +1,9 @@
 import { Zap, Clock, Euro } from "lucide-react";
 
 const stats = [
-  { icon: Zap, label: "50+ Automations Built" },
-  { icon: Clock, label: "10-20h/week Time Saved" },
-  { icon: Euro, label: "€300-5000 Project Range" },
+  { icon: Zap, label: "Peste 50+ Automatizări Construite" },
+  { icon: Clock, label: "10-20h/săptămână Timp Economisit" },
+  { icon: Euro, label: "Gamă de Preț €300-5000" },
 ];
 
 export default function TrustBar() {

@@ -2,32 +2,86 @@ import { CalendarDays, Wrench, Rocket } from "lucide-react";
 import { useFadeIn } from "@/hooks/useFadeIn";
 
 const steps = [
-  { icon: CalendarDays, num: "1", title: "15-Min Discovery Call", desc: "We discuss your workflow pain points and goals. No commitment required." },
-  { icon: Wrench, num: "2", title: "Custom Automation Build", desc: "I design & implement your system in n8n. 3-7 days typical turnaround." },
-  { icon: Rocket, num: "3", title: "Launch & Support", desc: "Deploy your automation + full documentation + 30-day priority support." },
+  {
+    icon: CalendarDays,
+    num: "01",
+    title: "Apel de Descoperire (15 Min)",
+    desc: "Discutăm punctele tale de durere și obiectivele. Nu este nevoie de niciun angajament — doar o conversație.",
+    accent: "from-violet-500/15 to-blue-500/10",
+    iconBg: "bg-violet-500/10",
+    iconColor: "text-violet-600",
+  },
+  {
+    icon: Wrench,
+    num: "02",
+    title: "Construcție Automatizare Personalizată",
+    desc: "Implementările standard sunt finalizate în 3-7 zile lucrătoare, cu actualizări zilnice de progres. Zero surprize, doar livrare predictibilă.",
+    accent: "from-blue-500/15 to-cyan-500/10",
+    iconBg: "bg-blue-500/10",
+    iconColor: "text-blue-600",
+  },
+  {
+    icon: Rocket,
+    num: "03",
+    title: "Lansare și Suport",
+    desc: "Implementăm sistemul, oferăm documentație completă și instruim echipa ta. Include 30 de zile de suport prioritar pentru o tranziție perfectă.",
+    accent: "from-emerald-500/15 to-teal-500/10",
+    iconBg: "bg-emerald-500/10",
+    iconColor: "text-emerald-600",
+  },
 ];
 
 export default function HowItWorks() {
-  const ref = useFadeIn();
+  const headerRef = useFadeIn();
+  const stepsRef = useFadeIn();
 
   return (
-    <section className="py-32">
-      <div ref={ref} className="fade-in-section container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">Simple Process. Powerful Results.</h2>
+    <section id="process" className="py-24 lg:py-48 relative overflow-hidden">
+      <div className="orb orb-2 absolute left-1/2 -translate-x-1/2 top-0 opacity-30" />
+
+      <div className="container mx-auto px-4 relative z-10">
+        {/* Header */}
+        <div ref={headerRef} className="fade-in-section text-center mb-16">
+          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-pill text-xs font-medium text-muted-foreground mb-5">
+            🚀 Proces
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+            Proces Simplu.{" "}
+            <span className="gradient-text">Rezultate Puternice.</span>
+          </h2>
+          <p className="mt-3 text-muted-foreground">De la primul apel la automatizarea live în zile, nu luni.</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-3xl mx-auto relative">
-          <div className="hidden md:block absolute top-5 left-[20%] right-[20%] h-px border-t border-dashed border-border" />
+        {/* Steps */}
+        <div
+          ref={stepsRef}
+          className="fade-in-section stagger grid md:grid-cols-3 gap-5 max-w-4xl mx-auto relative"
+        >
+          {/* Connector line — dashed with arrow dots between steps */}
+          <div className="hidden md:block absolute top-[2.2rem] left-[calc(33.3%+12px)] right-[calc(33.3%+12px)] z-0 pointer-events-none">
+            <div className="relative h-px border-t-2 border-dashed border-border/40 w-full">
+              {/* Dot at 1/2 */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-border/60" />
+            </div>
+          </div>
 
           {steps.map((s) => (
-            <div key={s.num} className="text-center relative">
-              <div className="mx-auto w-10 h-10 rounded-full bg-foreground flex items-center justify-center mb-6 relative z-10">
-                <span className="text-sm font-bold text-background">{s.num}</span>
+            <div
+              key={s.num}
+              className="glass rounded-2xl p-8 card-hover shimmer relative overflow-hidden group"
+            >
+              <div className={`absolute inset-0 bg-gradient-to-br ${s.accent} rounded-2xl`} />
+              <div className="relative z-10">
+                {/* Step number */}
+                <div className="flex items-center justify-between mb-6">
+                  <div className={`w-11 h-11 rounded-xl ${s.iconBg} border border-white/40 flex items-center justify-center transition-transform duration-300 group-hover:scale-110`}>
+                    <s.icon size={18} className={s.iconColor} strokeWidth={1.5} />
+                  </div>
+                  <span className="text-3xl font-black text-foreground/10 select-none group-hover:text-foreground/20 transition-colors duration-300">{s.num}</span>
+                </div>
+                <h3 className="text-sm font-bold text-foreground mb-3">{s.title}</h3>
+                <p className="text-xs text-foreground/65 leading-relaxed">{s.desc}</p>
               </div>
-              <s.icon size={20} className="text-muted-foreground mx-auto mb-3" strokeWidth={1.5} />
-              <h3 className="text-sm font-semibold text-foreground">{s.title}</h3>
-              <p className="mt-2 text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
             </div>
           ))}
         </div>

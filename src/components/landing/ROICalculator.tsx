@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { Clock, Euro, TrendingUp, ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useFadeIn } from "@/hooks/useFadeIn";
 
 function useCountUp(target: number, duration = 700) {
@@ -23,154 +23,113 @@ function useCountUp(target: number, duration = 700) {
 
 export default function ROICalculator({ onOpenCalendly }: { onOpenCalendly: () => void }) {
   const ref = useFadeIn();
-  const [employees, setEmployees] = useState(3);
-  const [hourlyRate, setHourlyRate] = useState(25);
+  const [hoursLost, setHoursLost] = useState(3);
+  const [hourlyRate, setHourlyRate] = useState(30);
 
-  // Math logic behind the calculator
-  const hoursPerDayRepetitive = 3; // assumption: 3 hours/day per employee doing repetitive work
-  const yearlyLostHours = employees * hoursPerDayRepetitive * 22 * 12;
+  const yearlyLostHours = hoursLost * 22 * 12;
   const yearlyLostMoney = yearlyLostHours * hourlyRate;
-  
-  // Estimate automation saves 85% of that time
   const yearlySavedMoney = yearlyLostMoney * 0.85;
 
   const animLostMoney = useCountUp(yearlyLostMoney);
   const animSavedMoney = useCountUp(yearlySavedMoney);
 
   return (
-    <section id="roi" className="py-24 lg:py-48 relative overflow-hidden">
-      {/* Orbs */}
-      <div className="orb orb-2 absolute -left-48 top-0 opacity-50" />
-      <div className="orb orb-3 absolute -right-48 bottom-0 opacity-40" />
-
-      <div className="container mx-auto px-4 relative z-10">
+    <section id="roi" className="py-24 lg:py-32 relative">
+      <div className="container mx-auto px-4">
         <div ref={ref} className="fade-in-section max-w-5xl mx-auto">
-          {/* Header */}
           <div className="text-center mb-16">
-            <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-pill text-xs font-medium text-muted-foreground mb-5">
-              <Sparkles size={12} className="text-violet-500" />
-              Calculator ROI
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border text-xs font-medium text-muted-foreground mb-5">
+              📊 Calculator ROI
             </span>
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
-              Ancora logică a investiției.
-              <br />
-              Joacă-te cu <span className="gradient-text-accent">cifrele tale.</span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight">
+              Cât te costă să <span className="gradient-text-accent">NU automatizezi?</span>
             </h2>
-            <p className="mt-4 font-bold text-foreground max-w-lg mx-auto">
-              Cât te costă, de fapt, să NU folosești AI?
+            <p className="mt-4 text-muted-foreground max-w-lg mx-auto">
+              Calculează cât pierzi anual pe căutare manuală de proprietăți, răspunsuri la DM-uri și gestionare lead-uri.
             </p>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8">
-            {/* ── Left: Sliders ── */}
-            <div className="glass rounded-[2rem] p-8 md:p-10 space-y-10 flex flex-col justify-center border border-white/50">
-              {/* Slider 1: Employees */}
+            {/* Sliders */}
+            <div className="border border-border rounded-xl p-8 md:p-10 space-y-10 bg-card">
               <div className="space-y-4">
                 <div className="flex items-end justify-between">
-                  <label className="text-sm font-medium text-foreground max-w-[200px]">
-                    Număr de angajați care fac sarcini repetitive
+                  <label className="text-sm font-medium text-foreground max-w-[220px]">
+                    Ore pierdute zilnic pe sarcini repetitive (DM-uri, căutare proprietăți)
                   </label>
-                  <span className="text-3xl font-bold text-foreground tabular-nums">
-                    {employees}
+                  <span className="font-display text-3xl font-bold text-foreground tabular-nums">
+                    {hoursLost}h
                   </span>
                 </div>
                 <input
                   type="range"
                   min={1}
-                  max={50}
+                  max={8}
                   step={1}
-                  value={employees}
-                  onChange={(e) => setEmployees(Number(e.target.value))}
+                  value={hoursLost}
+                  onChange={(e) => setHoursLost(Number(e.target.value))}
                   className="roi-slider w-full"
                   style={{
-                    background: `linear-gradient(to right, hsl(var(--foreground)) ${((employees - 1) / 49) * 100}%, hsl(var(--border)) ${((employees - 1) / 49) * 100}%)`,
+                    background: `linear-gradient(to right, hsl(var(--navy)) ${((hoursLost - 1) / 7) * 100}%, hsl(var(--border)) ${((hoursLost - 1) / 7) * 100}%)`,
                   }}
                 />
               </div>
 
-              {/* Slider 2: Hourly Rate */}
               <div className="space-y-4">
                 <div className="flex items-end justify-between">
                   <label className="text-sm font-medium text-foreground">
-                    Salariul mediu orar (€)
+                    Valoarea unei ore de muncă (€)
                   </label>
-                  <span className="text-3xl font-bold text-foreground tabular-nums">
+                  <span className="font-display text-3xl font-bold text-foreground tabular-nums">
                     €{hourlyRate}
                   </span>
                 </div>
                 <input
                   type="range"
-                  min={5}
+                  min={10}
                   max={100}
                   step={5}
                   value={hourlyRate}
                   onChange={(e) => setHourlyRate(Number(e.target.value))}
                   className="roi-slider w-full"
                   style={{
-                    background: `linear-gradient(to right, hsl(var(--foreground)) ${((hourlyRate - 5) / 95) * 100}%, hsl(var(--border)) ${((hourlyRate - 5) / 95) * 100}%)`,
+                    background: `linear-gradient(to right, hsl(var(--navy)) ${((hourlyRate - 10) / 90) * 100}%, hsl(var(--border)) ${((hourlyRate - 10) / 90) * 100}%)`,
                   }}
                 />
               </div>
             </div>
 
-            {/* ── Right: Results ── */}
+            {/* Results */}
             <div className="flex flex-col gap-5 justify-center">
-              {/* Lost Money */}
-              <div className="glass rounded-[2rem] p-8 card-hover border border-white/40">
-                <div className="flex flex-col gap-2">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                    Pierdere anuală prin muncă manuală
-                  </p>
-                  <p className="text-5xl font-bold text-foreground/40 tabular-nums">
-                    €{animLostMoney.toLocaleString()}
-                  </p>
-                  <p className="text-xs text-muted-foreground mt-2">
-                    Bani arși pe rutine administrative.
-                  </p>
-                </div>
+              <div className="border border-border rounded-xl p-8 bg-card">
+                <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-2">
+                  Pierdere anuală — muncă manuală
+                </p>
+                <p className="font-display text-4xl font-bold text-foreground/40 tabular-nums">
+                  €{animLostMoney.toLocaleString()}
+                </p>
+                <p className="text-xs text-muted-foreground mt-2">Bani pierduți pe sarcini pe care AI-ul le poate face.</p>
               </div>
 
-              {/* Saved Money */}
-              <div className="glass rounded-[2rem] p-8 card-hover border border-white/60 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-teal-500/10 opacity-50" />
-                <div className="relative z-10 flex flex-col gap-2">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-                    Economie prin automatizare
-                  </p>
-                  <p className="text-5xl font-bold text-emerald-600 dark:text-emerald-400 tabular-nums drop-shadow-md">
-                    €{animSavedMoney.toLocaleString()}
-                  </p>
-                  <p className="text-xs text-muted-foreground mt-2">
-                    Sistemul rulează, compania încasează.
-                  </p>
-                </div>
+              <div className="border border-success/30 rounded-xl p-8 bg-success/5">
+                <p className="text-xs font-semibold uppercase tracking-widest text-success mb-2">
+                  Economie prin automatizare
+                </p>
+                <p className="font-display text-4xl font-bold text-success tabular-nums">
+                  €{animSavedMoney.toLocaleString()}
+                </p>
+                <p className="text-xs text-muted-foreground mt-2">Sistemul lucrează, tu închei tranzacții.</p>
               </div>
 
-              {/* Multiplicator / Error Subtext */}
-              <p className="text-[10.5px] text-foreground/40 text-center px-4">
-                *Include un multiplicator de 1.2x pentru reducerea erorilor umane și creșterea vitezei operaționale.
-              </p>
-
-              {/* Contextual CTA */}
               <div className="flex justify-center mt-2">
                 <button
                   onClick={onOpenCalendly}
-                  className="group inline-flex items-center gap-1.5 text-sm font-bold text-foreground hover:text-emerald-500 transition-colors"
+                  className="btn-glow inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-3.5 rounded-lg text-sm font-semibold w-full sm:w-auto"
                 >
-                  Vreau această economie în firma mea 
-                  <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                  Vreau această economie <ArrowRight size={14} />
                 </button>
               </div>
             </div>
-          </div>
-          
-          <div className="mt-14 flex justify-center fade-in-section" ref={ref}>
-             <button
-                onClick={onOpenCalendly}
-                className="btn-glow inline-flex w-full sm:w-auto items-center justify-center gap-2 bg-foreground text-background px-10 py-4 rounded-2xl text-[15px] font-bold shadow-xl"
-              >
-                Oprește Pierderile Acum <ArrowRight size={18} />
-              </button>
           </div>
         </div>
       </div>

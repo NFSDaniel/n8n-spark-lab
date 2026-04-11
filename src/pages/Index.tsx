@@ -1,10 +1,8 @@
 import { useState } from "react";
 import Navbar from "@/components/landing/Navbar";
 import Hero from "@/components/landing/Hero";
-import MetricsCards from "@/components/landing/MetricsCards";
-import AboutMe from "@/components/landing/AboutMe";
+import PainPoints from "@/components/landing/PainPoints";
 import Services from "@/components/landing/Services";
-import TechStack from "@/components/landing/TechStack";
 import Portfolio from "@/components/landing/Portfolio";
 import HowItWorks from "@/components/landing/HowItWorks";
 import ROICalculator from "@/components/landing/ROICalculator";
@@ -12,24 +10,22 @@ import Pricing from "@/components/landing/Pricing";
 import Testimonials from "@/components/landing/Testimonials";
 import FAQ from "@/components/landing/FAQ";
 import FinalCTA from "@/components/landing/FinalCTA";
-import SecurityBanner from "@/components/landing/SecurityBanner";
 import Footer from "@/components/landing/Footer";
 import CalendlyModal from "@/components/landing/CalendlyModal";
 import VideoModal from "@/components/landing/VideoModal";
 import WhatsAppButton from "@/components/landing/WhatsAppButton";
+import MobileStickyBar from "@/components/landing/MobileStickyBar";
 
 const Index = () => {
   const [calendlyOpen, setCalendlyOpen] = useState(false);
   const [videoOpen, setVideoOpen] = useState(false);
 
   return (
-    <main>
+    <main className="pb-16 md:pb-0">
       <Navbar onOpenCalendly={() => setCalendlyOpen(true)} />
       <Hero onOpenCalendly={() => setCalendlyOpen(true)} />
-      <MetricsCards />
-      <AboutMe />
+      <PainPoints />
       <Services />
-      <TechStack />
       <Portfolio />
       <HowItWorks />
       <ROICalculator onOpenCalendly={() => setCalendlyOpen(true)} />
@@ -37,9 +33,9 @@ const Index = () => {
       <Testimonials />
       <FAQ />
       <FinalCTA onOpenCalendly={() => setCalendlyOpen(true)} />
-      <SecurityBanner />
       <Footer />
       <WhatsAppButton />
+      <MobileStickyBar onOpenCalendly={() => setCalendlyOpen(true)} />
       <CalendlyModal open={calendlyOpen} onClose={() => setCalendlyOpen(false)} />
       <VideoModal open={videoOpen} onClose={() => setVideoOpen(false)} />
     </main>

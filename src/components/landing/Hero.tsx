@@ -36,7 +36,7 @@ export default function Hero({ onOpenCalendly }: { onOpenCalendly: () => void })
         </h1>
 
         <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-          Consemnări automate, lead-uri calificate din Instagram și OLX, zero neprezentări la vizionări. Sistemul care aduce proprietăți și clienți noi — fără să ridici un deget.
+          Îți construiesc un sistem care găsește proprietăți pe OLX, răspunde la DM-uri și trimite reminder-uri de vizionare. Tu te prezinți la vizionări. Restul e automat, în fiecare zi.
         </p>
 
         {/* CTAs */}
@@ -64,19 +64,6 @@ export default function Hero({ onOpenCalendly }: { onOpenCalendly: () => void })
           ))}
         </div>
 
-        {/* 3 mini stats */}
-        <div className="mt-14 grid grid-cols-3 gap-4 max-w-lg mx-auto">
-          {[
-            { value: "50+", label: "Automatizări" },
-            { value: "10-20h", label: "Economie / săpt." },
-            { value: "24/7", label: "Disponibilitate" },
-          ].map((s) => (
-            <div key={s.label} className="text-center">
-              <p className="font-display text-2xl font-bold text-foreground">{s.value}</p>
-              <p className="text-xs text-muted-foreground mt-1">{s.label}</p>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   );

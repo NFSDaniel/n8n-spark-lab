@@ -16,7 +16,7 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
               Investiție <span className="gradient-text-accent">personalizată</span>
             </h2>
             <p className="mt-3 text-muted-foreground max-w-xl mx-auto">
-              Fiecare agenție imobiliară are nevoie de altceva. Costul reflectă complexitatea sistemului tău.
+              Nu am pachete fixe pentru că nu construiesc același lucru de două ori. Îți spun prețul exact după ce înțeleg ce ai nevoie.
             </p>
           </div>
 
@@ -34,7 +34,6 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
                 {[
                   { icon: Scale, title: "Complexitatea Sistemului", desc: "Câte platforme integrăm (Instagram, OLX, CRM, Calendar)." },
                   { icon: Zap, title: "Urgența Implementării", desc: "Livrare express în 3 zile sau standard în 7 zile." },
-                  { icon: ShieldCheck, title: "Volum de Lead-uri", desc: "Sistemul se adaptează la volumul portofoliului tău." },
                 ].map((item) => (
                   <li key={item.title} className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-lg bg-muted flex items-center justify-center shrink-0">
@@ -60,12 +59,12 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
                   <div className="mb-8">
                     <p className="text-sm text-primary-foreground/70 font-medium mb-2">Costul per sistem variază între:</p>
                     <div className="flex items-baseline gap-2">
-                      <span className="font-display text-5xl md:text-6xl font-bold tracking-tighter">€200</span>
+                      <span className="font-display text-5xl md:text-6xl font-bold tracking-tighter">€300</span>
                       <span className="text-3xl font-light text-primary-foreground/40">–</span>
-                      <span className="font-display text-5xl md:text-6xl font-bold tracking-tighter">€5K+</span>
+                      <span className="font-display text-5xl md:text-6xl font-bold tracking-tighter">€800</span>
                     </div>
                     <p className="text-[11px] text-primary-foreground/50 font-bold tracking-wide uppercase mt-3">
-                      Media pentru un sistem complet de agent imobiliar: €1.5k – €3k
+                      Majoritatea agenților investesc în acest prag pentru primul sistem. De acolo extindem dacă are sens.
                     </p>
                   </div>
 

@@ -22,8 +22,8 @@ export default function Navbar({ onOpenCalendly }: { onOpenCalendly: () => void 
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-background/90 backdrop-blur-md border-b border-border shadow-sm"
-          : "bg-transparent"
+          ? "bg-background/70 backdrop-blur-xl border-b border-border shadow-[0_4px_30px_rgba(0,0,0,0.1)] py-1"
+          : "bg-transparent py-2"
       }`}
     >
       <div className="container mx-auto flex items-center justify-between h-16 px-4">

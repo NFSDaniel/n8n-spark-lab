@@ -14,7 +14,7 @@ export default function FinalCTA({ onOpenCalendly }: { onOpenCalendly: () => voi
             </h2>
 
             <p className="mt-5 text-primary-foreground/70 text-base max-w-md mx-auto leading-relaxed">
-              Programează un apel gratuit de 15 minute. Îți arăt exact ce poți automatiza — fără angajament, fără presiune.
+              Programează un apel gratuit de 15 minute. Îți arăt exact ce poți automatiza în următoarele zile.
             </p>
 
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">

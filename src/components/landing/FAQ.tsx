@@ -19,8 +19,8 @@ const faqs = [
     a: "Dacă are API sau webhook, da. Integrez cu OLX, Storia, Instagram, WhatsApp, Google Calendar, CRM-uri (Pipedrive, HubSpot), Telegram și peste 500+ alte platforme.",
   },
   {
-    q: "De ce aș avea încredere într-un tânăr de 16 ani?",
-    a: "Am construit peste 50 de automatizări pentru agenți imobiliari reali. Vârsta nu determină calitatea muncii — rezultatele da. Programează un apel gratuit și judecă singur.",
+    q: "Cum știu că sistemul chiar funcționează după ce îl lansăm?",
+    a: "Sistemele rulează pe infrastructură monitorizată 24/7. Dacă o platformă își schimbă API-ul, primesc o alertă instantanee. În plus, ai 30 de zile de garanție și suport tehnic inclus.",
   },
 ];
 

@@ -34,6 +34,7 @@ export default function Services() {
 
   return (
     <section id="services" className="py-24 lg:py-32 relative">
+      <div className="gradient-divider absolute top-0 left-0 right-0 opacity-10" />
       <div className="container mx-auto px-4">
         <div ref={ref} className="fade-in-section text-center mb-16">
           <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border text-xs font-medium text-muted-foreground mb-5">
@@ -54,7 +55,7 @@ export default function Services() {
           {services.map((s) => (
             <div
               key={s.title}
-              className="border border-border rounded-xl p-6 card-hover bg-card group"
+              className="border border-border rounded-xl p-6 card-hover bg-card group hover:shadow-[0_0_30px_hsl(var(--champagne)/0.15)] hover:border-accent/40 transition-all duration-300"
             >
               <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center mb-5 group-hover:bg-accent/20 transition-colors">
                 <s.icon size={18} className="text-foreground" strokeWidth={1.5} />

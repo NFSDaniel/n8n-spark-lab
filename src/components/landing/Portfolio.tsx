@@ -20,7 +20,7 @@ const projects: Project[] = [
   {
     title: "Instagram Lead Machine pentru Agenție Imobiliară",
     before: "3h/zi răspunsuri manuale la DM-uri pe Instagram.",
-    after: "Răspunsuri automate, vizionări rezervate în calendar, alerte Telegram — zero intervenție.",
+    after: "Răspunsuri automate, vizionări rezervate în calendar, alerte Telegram — fără să faci nimic manual.",
     result: "3x mai multe vizionări · 2h/zi economisite",
     tags: ["n8n", "OpenAI", "Instagram API", "Google Calendar"],
     featured: true,
@@ -34,7 +34,7 @@ const projects: Project[] = [
     title: "Scraper Proprietăți OLX → CRM Pipeline",
     before: "Căutare manuală zilnică pe OLX pentru proprietăți noi.",
     after: "Scraping automat, notificare instantanee, date direct în CRM.",
-    result: "5 consemnări noi/zi · Avantaj competitiv",
+    result: "5 consemnări noi/zi · Înainte ca concurența să vadă anunțul",
     tags: ["n8n", "Apify", "Pipedrive", "Telegram"],
     featured: false,
     caseStudy: {
@@ -159,7 +159,7 @@ export default function Portfolio() {
           {projects.map((p) => (
             <div
               key={p.title}
-              className={`border border-border rounded-xl overflow-hidden card-hover bg-card group ${p.featured ? "md:row-span-2" : ""}`}
+              className={`border border-border rounded-xl overflow-hidden card-hover bg-card group ${p.featured ? "md:row-span-2" : ""} hover:shadow-[0_0_30px_hsl(var(--champagne)/0.1)] hover:border-accent/30 transition-all duration-300`}
             >
               {/* Before/After header */}
               <div className="p-6 border-b border-border">

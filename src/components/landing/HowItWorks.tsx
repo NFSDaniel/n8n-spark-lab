@@ -18,7 +18,7 @@ const steps = [
     icon: Rocket,
     num: "03",
     title: "Lansare și Suport",
-    desc: "Implementăm totul, te instruiesc și ai 30 de zile de suport inclus. Tu doar închei tranzacții.",
+    desc: "Implementăm totul, te instruiesc și ai 30 de zile de suport inclus.",
   },
 ];
 

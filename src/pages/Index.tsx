@@ -1,9 +1,12 @@
 import { useState } from "react";
 import Navbar from "@/components/landing/Navbar";
 import Hero from "@/components/landing/Hero";
-import PainPoints from "@/components/landing/PainPoints";
+import MetricsCards from "@/components/landing/MetricsCards";
+import LogoCloud from "@/components/landing/LogoCloud";
+import ProblemSection from "@/components/landing/ProblemSection";
 import Services from "@/components/landing/Services";
 import Portfolio from "@/components/landing/Portfolio";
+import AboutMe from "@/components/landing/AboutMe";
 import HowItWorks from "@/components/landing/HowItWorks";
 import ROICalculator from "@/components/landing/ROICalculator";
 import Pricing from "@/components/landing/Pricing";
@@ -24,13 +27,16 @@ const Index = () => {
     <main className="pb-16 md:pb-0">
       <Navbar onOpenCalendly={() => setCalendlyOpen(true)} />
       <Hero onOpenCalendly={() => setCalendlyOpen(true)} />
-      <PainPoints />
+      <MetricsCards />
+      <LogoCloud />
+      <ProblemSection />
+      <AboutMe />
       <Services />
       <Portfolio />
-      <HowItWorks />
       <ROICalculator onOpenCalendly={() => setCalendlyOpen(true)} />
-      <Pricing onOpenCalendly={() => setCalendlyOpen(true)} />
       <Testimonials />
+      <HowItWorks />
+      <Pricing onOpenCalendly={() => setCalendlyOpen(true)} />
       <FAQ />
       <FinalCTA onOpenCalendly={() => setCalendlyOpen(true)} />
       <Footer />

@@ -38,13 +38,13 @@ export default function Services() {
       <div className="container mx-auto px-4">
         <div ref={ref} className="fade-in-section text-center mb-16">
           <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border text-xs font-medium text-muted-foreground mb-5">
-            ⚡ Servicii
+            ⚡ Exemple de soluții
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight">
-            Ce <span className="gradient-text-accent">automatizez</span> pentru tine
+            Ce poate fi <span className="gradient-text-accent">automatizat</span> în afacerea ta
           </h2>
-          <p className="mt-4 text-muted-foreground max-w-md mx-auto">
-            4 sisteme care transformă modul în care lucrezi ca agent imobiliar.
+          <p className="mt-4 text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            Nu există un pachet standard. Există afacerea ta — cu problemele ei specifice. Mai jos sunt <span className="text-foreground font-semibold">exemple de soluții</span> pe care le-am construit deja. Ce primești tu depinde de ce descoperim împreună în primul apel.
           </p>
         </div>
 

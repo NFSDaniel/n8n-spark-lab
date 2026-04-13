@@ -5,20 +5,20 @@ const steps = [
   {
     icon: CalendarDays,
     num: "01",
-    title: "Apel de Descoperire (15 Min)",
-    desc: "Discutăm ce te consumă cel mai mult ca agent imobiliar. Zero angajament — doar o conversație.",
+    title: "Diagnosticare (Apel gratuit)",
+    desc: "Îmi povestești cum arată o zi din activitatea ta. Ce faci, ce eviți, ce îți scapă. Nu e un apel de vânzare — e o conversație în care înțeleg afacerea înainte să propun orice.",
   },
   {
     icon: Wrench,
     num: "02",
-    title: "Construcție Automatizare",
-    desc: "Construiesc sistemul personalizat în 3-7 zile. Primești update-uri zilnice de progres.",
+    title: "Prescripția",
+    desc: "Îți prezint un plan clar: ce sisteme au sens pentru situația ta, în ce ordine, cât timp economisești și care e investiția totală. Fără surprize ulterior.",
   },
   {
     icon: Rocket,
     num: "03",
-    title: "Lansare și Suport",
-    desc: "Implementăm totul, te instruiesc și ai 30 de zile de suport inclus.",
+    title: "Implementare și suport",
+    desc: "Construiesc sistemele în 3–7 zile, le lansăm împreună și rămân 30 de zile alături de tine să mă asigur că totul funcționează cum trebuie.",
   },
 ];
 

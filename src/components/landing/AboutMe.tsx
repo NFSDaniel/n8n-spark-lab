@@ -5,22 +5,22 @@ const traits = [
   {
     icon: Code,
     title: "Autodidact",
-    desc: "Am început să programez la 14 ani. Fără universitate, fără cursuri — doar curiozitate și muncă continuă.",
+    desc: "Am început la 14 ani. Fără universitate, fără cursuri. Doar curiozitate și muncă.",
   },
   {
     icon: Zap,
-    title: "Obsedat de Viteză",
-    desc: "Livrez în zile, nu săptămâni. Fără jargon tehnic sau procese complicate.",
+    title: "Direct",
+    desc: "Îți spun clar ce funcționează pentru afacerea ta și ce nu. Fără promisiuni umflate.",
   },
   {
     icon: Heart,
-    title: "Fără Dispariții",
-    desc: "Nu livrez și dispar. Dacă ceva nu merge cum trebuie, sun eu primul.",
+    title: "Fără dispariții",
+    desc: "Dacă ceva nu merge după livrare, sun eu primul. Nu aștept să fii tu cel care raportează problema.",
   },
   {
     icon: Trophy,
-    title: "Orientat pe Rezultate",
-    desc: "Peste 50 de automatizări construite. Fiecare a avut un impact măsurabil asupra fluxului de lucru.",
+    title: "Orientat pe rezultat",
+    desc: "Nu livrăm sisteme. Livrăm ore recuperate și clienți care nu mai scapă printre degete.",
   },
 ];
 
@@ -102,13 +102,13 @@ export default function AboutMe() {
             <div className="space-y-6">
               <div className="space-y-4 text-base text-muted-foreground leading-relaxed">
                 <p>
-                  Am 16 ani și am crescut construind cu aceste instrumente. Majoritatea oamenilor încă se întreabă ce e cu AI-ul. Eu construiesc cu el de 2 ani.
+                  Am 16 ani. Știu că mulți se opresc aici.
                 </p>
                 <p>
-                  Îți construiesc un sistem care lucrează și atunci când tu dormi.
+                  Dar am construit sisteme de automatizare de 2 ani, am studiat singur, fără cursuri sau facultate, și am lucrat îndeaproape cu agenți imobiliari ca să înțeleg cum arată cu adevărat o zi de-a lor.
                 </p>
                 <p>
-                  Tu te ocupi de clienți. Restul îl fac sistemele.
+                  Nu vin cu un pachet pregătit. Vin cu întrebări: Cum arată ziua ta? Ce urăști să faci? Unde vrei să ajungi în 6 luni? Abia după ce înțeleg afacerea, îți spun ce are sens să automatizăm — și ce nu.
                 </p>
               </div>
 

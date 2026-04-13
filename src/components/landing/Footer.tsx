@@ -13,14 +13,14 @@ export default function Footer() {
               <span className="text-foreground font-semibold text-sm">Daniel Tofan</span>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
-              Automatizări AI pentru agenți imobiliari. 16 ani. Peste 50 de proiecte livrate.
+              Daniel Tofan — Consultant automatizări AI pentru agenți imobiliari.
             </p>
             <p className="text-muted-foreground/40 text-xs mt-4">© 2025 Daniel Tofan. Toate drepturile rezervate.</p>
           </div>
 
           <div className="flex flex-wrap gap-x-6 gap-y-2 justify-start md:justify-center items-start pt-1">
             {[
-              { label: "Servicii", href: "#services" },
+              { label: "Soluții", href: "#services" },
               { label: "Portofoliu", href: "#portfolio" },
               { label: "Prețuri", href: "#pricing" },
               { label: "FAQ", href: "#faq" },

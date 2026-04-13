@@ -13,10 +13,10 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
               💳 Investiție
             </span>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight">
-              Investiție <span className="gradient-text-accent">personalizată</span>
+              Investiție pe baza <span className="gradient-text-accent">valorii</span>, nu a orelor
             </h2>
             <p className="mt-3 text-muted-foreground max-w-xl mx-auto">
-              Nu am pachete fixe pentru că nu construiesc același lucru de două ori. Îți spun prețul exact după ce înțeleg ce ai nevoie.
+              Nu am tarife fixe pentru că nu construiesc același lucru de două ori. Prețul îl stabilim după ce înțeleg ce pierzi acum și ce câștigi după.
             </p>
           </div>
 
@@ -63,17 +63,17 @@ export default function Pricing({ onOpenCalendly }: { onOpenCalendly: () => void
                       <span className="text-3xl font-light text-primary-foreground/40">–</span>
                       <span className="font-display text-5xl md:text-6xl font-bold tracking-tighter">€800</span>
                     </div>
-                    <p className="text-[11px] text-primary-foreground/50 font-bold tracking-wide uppercase mt-3">
-                      Majoritatea agenților investesc în acest prag pentru primul sistem. De acolo extindem dacă are sens.
+                    <p className="text-[11px] text-primary-foreground/50 font-bold tracking-wide uppercase mt-3 text-pretty">
+                      Ca referință, majoritatea proiectelor se încadrează între 300 și 800 EUR — dar nu ăsta e primul număr la care ar trebui să te uiți. Primul număr e: câte ore recuperezi în fiecare săptămână?
                     </p>
                   </div>
 
-                  <div className="space-y-3 mb-10">
+                  <div className="space-y-3 mb-10 text-left">
                     {[
                       "Implementare completă + documentație",
-                      "30 zile suport prioritar inclus",
-                      "Update-uri automate la schimbări de API",
-                      "Consultanță gratuită de 15 minute",
+                      "30 de zile suport prioritar",
+                      "Actualizări la schimbări de API",
+                      "Diagnosticare gratuită inclusă",
                     ].map((f) => (
                       <div key={f} className="flex items-center gap-3">
                         <Check size={14} className="text-success shrink-0" />

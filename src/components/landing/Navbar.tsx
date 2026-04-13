@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, ArrowRight } from "lucide-react";
 
 const links = [
-  { label: "Servicii", href: "#services" },
+  { label: "Soluții", href: "#services" },
   { label: "Portofoliu", href: "#portfolio" },
   { label: "Prețuri", href: "#pricing" },
   { label: "FAQ", href: "#faq" },

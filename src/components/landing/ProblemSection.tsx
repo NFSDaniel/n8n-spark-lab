@@ -12,11 +12,16 @@ export default function ProblemSection() {
             ⚠️ Problema
           </span>
           <p className="font-display text-2xl md:text-3xl lg:text-4xl text-foreground leading-relaxed font-semibold">
-            Dimineața verifici OLX, răspunzi la DM-uri, trimiți reminder-uri pe WhatsApp. Seara ești obosit și tot îți mai scapă câte un client.
+            Dimineața verifici OLX-ul, răspunzi la mesaje, trimiți remindere. Seara ești obosit și tot îți mai scapă câte un client.
             <br />
             <br />
             <span className="text-muted-foreground">
-              Nu e lipsă de muncă — e muncă pe care n-ar trebui s-o faci tu.
+              Nu e lipsă de muncă. E muncă pe care n-ar trebui să o faci tu.
+            </span>
+            <br />
+            <br />
+            <span className="text-xl md:text-2xl font-medium block mt-4">
+              Problema nu e că n-ai un bot. Problema e că nimeni nu s-a uitat cu atenție la cum lucrezi și nu ți-a spus exact unde se duc orele. Asta facem noi în primul apel.
             </span>
           </p>
         </div>

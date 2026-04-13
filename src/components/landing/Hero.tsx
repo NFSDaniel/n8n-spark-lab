@@ -29,14 +29,14 @@ export default function Hero({ onOpenCalendly }: { onOpenCalendly: () => void })
 
         {/* Headline */}
         <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08]">
-          Agentul tău AI lucrează{" "}
-          <span className="gradient-text-accent">24/7.</span>
+          Afacerea ta imobiliară are locuri unde{" "}
+          <span className="gradient-text-accent">pierzi timp și bani</span> în fiecare zi.
           <br />
-          Tu închei tranzacțiile.
+          Eu le găsesc.
         </h1>
 
         <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-          Îți construiesc un sistem care găsește proprietăți pe OLX, răspunde la DM-uri și trimite reminder-uri de vizionare. Tu te prezinți la vizionări. Restul e automat, în fiecare zi.
+          Nu îți vând un bot sau un scraper. Îți analizez ziua de lucru, înțeleg ce te consumă cel mai mult și îți prezint un plan concret — ce poate fi automatizat, ce nu, cât timp economisești și în cât timp livrăm. Abia după aceea discutăm despre sisteme.
         </p>
 
         {/* CTAs */}

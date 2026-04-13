@@ -10,11 +10,11 @@ export default function FinalCTA({ onOpenCalendly }: { onOpenCalendly: () => voi
         <div ref={ref} className="fade-in-section max-w-2xl mx-auto">
           <div className="bg-primary rounded-xl p-12 text-center text-primary-foreground">
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight leading-tight">
-              Ești gata să automatizezi portofoliul tău imobiliar?
+              Ești gata să afli unde pierzi timp în fiecare zi?
             </h2>
 
             <p className="mt-5 text-primary-foreground/70 text-base max-w-md mx-auto leading-relaxed">
-              Programează un apel gratuit de 15 minute. Îți arăt exact ce poți automatiza în următoarele zile.
+              30 de minute. Gratuit. Fără angajament. La final știi exact ce poate fi automatizat în afacerea ta și cât costă — indiferent dacă mergem mai departe sau nu.
             </p>
 
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -22,7 +22,7 @@ export default function FinalCTA({ onOpenCalendly }: { onOpenCalendly: () => voi
                 onClick={onOpenCalendly}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary-foreground text-primary px-10 py-4 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity"
               >
-                Programează Apel Gratuit <ArrowRight size={16} />
+                Programează o sesiune de diagnosticare <ArrowRight size={16} />
               </button>
               <a
                 href="https://wa.me/?text=Salut%20Daniel!%20Sunt%20agent%20imobiliar%20și%20vreau%20să%20automatizez..."
